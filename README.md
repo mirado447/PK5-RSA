@@ -109,17 +109,11 @@ diff LargeFile4 LargeFile2
 Aucune sortie = les deux fichiers sont **identiques**, le chiffrement/déchiffrement a fonctionné sans perte.
 
 ---
-
-## Ce qu'on retient
-
-| | RSA seul | Solution hybride (smime) | AES + clé fichier |
-|---|---|---|---|
-| Taille de données supportée | Quelques centaines d'octets max | Illimitée | Illimitée |
-| Vitesse sur gros fichier | Impossible | Rapide (AES fait le gros du travail) | Rapide |
-| Partage de la clé | N/A | Clé publique du destinataire suffit | Le fichier `KEY` doit être transmis de façon sécurisée |
-
-C'est exactement le principe utilisé par HTTPS/TLS : l'asymétrique sert à échanger une clé de session, et le symétrique chiffre ensuite le trafic réel — combinant sécurité de l'asymétrique et rapidité du symétrique.
-
 ## Démo
 
-[![asciicast](https://asciinema.org/a/XXXXXX.svg)](https://asciinema.org/a/XXXXXX)
+📼 [Voir l'enregistrement de la démo (fichier .cast)](LIEN_GOOGLE_DRIVE_ICI)
+
+Pour lire l'enregistrement localement :
+```bash
+asciinema play demo.cast
+```
